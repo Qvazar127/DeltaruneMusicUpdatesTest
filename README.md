@@ -2,7 +2,6 @@
 
 Automatic music player for DELTARUNE Fight on Roblox. Windows x64 · C# / WPF · English and Russian.
 
-DeltaruneMusic v13.7 распознаёт босса и фазу боя по фрагментам экрана Roblox и воспроизводит локальные треки. Музыка в поставку не входит. Это независимый фанатский проект.
 
 ## Запуск
 
